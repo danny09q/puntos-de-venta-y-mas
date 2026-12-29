@@ -47,6 +47,11 @@ for (const b of puntos) {
   });
 }
 
+/* Al reproducir un video se pausan los demás */
+document.addEventListener("play", (e) => {
+  for (const v of document.querySelectorAll("video")) if (v !== e.target) v.pause();
+}, true);
+
 /* Aparición al bajar */
 const ojo = new IntersectionObserver((entradas) => {
   for (const e of entradas) {

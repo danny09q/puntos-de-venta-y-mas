@@ -92,6 +92,10 @@ figure img.cambia{opacity:0}
 .trabajos p{display:flex;gap:24px;margin-top:6px}
 .trabajos a{color:var(--acento);font-weight:700;padding:8px 0;text-underline-offset:4px}
 
+.peliculas{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.peliculas video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:22px;background:var(--carbon);border:1px solid #ffffff40}
+.peliculas h3{margin-top:12px;font-size:19px}
+
 .camino{position:relative;max-width:820px;padding-left:40px}
 .camino ol{list-style:none}
 .camino li{padding-bottom:40px}
@@ -125,6 +129,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-
   .titulo{gap:18px;margin-bottom:36px}
   .mosaico{gap:40px}
   .tarjetas,.trabajos{grid-template-columns:1fr}
+  .peliculas{grid-template-columns:repeat(2,1fr);gap:14px}
   section.contacto{margin:0 12px 50px;gap:28px;padding:34px 22px}
   .ganas-cuerpo{gap:32px}
   figure{width:min(74%,300px)}
