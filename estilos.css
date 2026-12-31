@@ -21,6 +21,7 @@ p{text-wrap:pretty}
 .barra{position:fixed;z-index:20;top:14px;left:var(--lado);right:var(--lado);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 12px 10px 22px;border:1px solid #ffffff55;border-radius:999px;background:#000c;backdrop-filter:blur(10px)}
 .marca{font:700 22px/1 var(--titulo);text-transform:uppercase;color:var(--blanco);text-decoration:none}
 .marca span{color:var(--acento);margin-left:.25em}
+.menu{display:none}
 .barra nav{display:flex;gap:6px}
 .barra nav a{color:var(--blanco);text-decoration:none;font:500 16px var(--titulo);padding:8px 16px;border-radius:999px;transition:background-color .2s}
 @media (hover:hover) and (pointer:fine){.barra nav a:hover{background:#ffffff1f}}
@@ -123,8 +124,12 @@ footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-
 .renglon-mask{padding:.08em 0;margin:-.08em 0}
 
 @media (max-width:900px){
-  .barra{left:12px;right:12px;justify-content:center;padding:14px}
+  .barra{left:12px;right:12px;padding:8px 8px 8px 20px}
+  .marca{font-size:19px}
+  .js .menu{display:block;min-height:44px;padding:0 18px;border:0;border-radius:999px;background:#ffffff1f;color:var(--blanco);font:500 16px var(--titulo);cursor:pointer}
   .barra nav{display:none}
+  .barra.abierta nav{display:grid;position:absolute;top:calc(100% + 8px);left:0;right:0;padding:10px;border:1px solid #ffffff55;border-radius:24px;background:#000}
+  .barra.abierta nav a{padding:12px 16px;font-size:18px}
   .titulo,.mosaico,.ganas-cuerpo,section.contacto{grid-template-columns:1fr}
   .titulo{gap:18px;margin-bottom:36px}
   .mosaico{gap:40px}
@@ -141,3 +146,4 @@ footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-
   .acordeon li>div,.acordeon button::after,figure img{transition:none}
 }
 .contacto .boton-messenger{margin:0;justify-self:start}
+footer a{color:inherit}

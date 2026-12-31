@@ -84,3 +84,13 @@ if (window.SplitText && window.ScrollTrigger && !quieto) {
     scrollTrigger: { trigger: ".mosaico", start: "top bottom", end: "bottom top", scrub: true },
   });
 }
+
+/* Menú en celular */
+{
+  const barra = document.querySelector(".barra"), menu = barra.querySelector(".menu");
+  const abrir = (si) => { barra.classList.toggle("abierta", si); menu.setAttribute("aria-expanded", si); };
+  menu.addEventListener("click", () => abrir(!barra.classList.contains("abierta")));
+  barra.querySelector("nav").addEventListener("click", (e) => { if (e.target.closest("a")) abrir(false); });
+  document.addEventListener("click", (e) => { if (!barra.contains(e.target)) abrir(false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && barra.classList.contains("abierta")) { abrir(false); menu.focus(); } });
+}
