@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos y animaciones para negocios · Puntos de venta y más</title>
+<meta name="description" content="Anuncios en video con tu producto en 3D, tu nombre y voz. Para negocios de Ixtlahuaca, Jiquipilco y alrededores.">
+<meta name="theme-color" content="#ff6a1f">
+<meta property="og:title" content="Videos y animaciones para tu negocio">
+<meta property="og:description" content="Escribe el nombre de tu negocio y míralo en un anuncio.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danny09q.github.io/puntos-de-venta-y-mas/animaciones/">
+<meta property="og:image" content="https://danny09q.github.io/puntos-de-venta-y-mas/animaciones/videos/portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preload" href="fuentes/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="salta" href="#videos">Ir a los videos</a>
+<header class="barra">
+  <a class="marca" href="https://danny09q.github.io/puntos-de-venta-y-mas/">Puntos de venta y más</a>
+  <nav aria-label="Secciones"><a href="#videos">Videos</a><a href="#prueba">Pon tu nombre</a><a href="#fechas">Fechas</a></nav>
+  <a class="pide" href="#contacto">Pide el tuyo</a>
+</header>
+
+<main>
+<section class="portada" id="inicio" aria-labelledby="titulo">
+  <div class="fija">
+    <h1 id="titulo"><span>Videos que</span> <span>antojan</span></h1>
+    <canvas id="estrella" role="img" aria-label="Hamburguesa en 3D que se abre por capas al bajar"></canvas>
+    <ul id="capas" aria-hidden="true"></ul>
+    <div class="pie">
+      <p>Hacemos anuncios en video con tu producto, tu nombre y voz, para negocios de Ixtlahuaca, Jiquipilco y alrededores.</p>
+      <a class="boton" href="#videos">Ver los videos</a>
+    </div>
+    <p class="adentro" id="adentro">Cada parte de lo que vendes puede salir en tu anuncio.</p>
+  </div>
+</section>
+
+<section class="videos" id="videos">
+  <div class="texto">
+    <h2>Dos anuncios terminados</h2>
+    <p>Duran menos de 15 segundos. Súbele al volumen: traen voz y música.</p>
+    <p class="nota">Son muestras. En el tuyo van tu nombre, tu teléfono y lo que tú vendes.</p>
+  </div>
+  <figure>
+    <video controls playsinline preload="none" poster="videos/rosca.jpg" width="1080" height="1920" src="videos/rosca.mp4" aria-label="Anuncio de rosca de Reyes, con voz"></video>
+    <figcaption><b>Rosca de Reyes</b> Para panaderías</figcaption>
+  </figure>
+  <figure>
+    <video controls playsinline preload="none" poster="videos/hamburguesa.jpg" width="1080" height="1920" src="videos/hamburguesa.mp4" aria-label="Anuncio de hamburguesa, con voz"></video>
+    <figcaption><b>Hamburguesa</b> Para negocios de comida</figcaption>
+  </figure>
+</section>
+
+<section class="prueba" id="prueba">
+  <div class="mandos">
+    <h2>Míralo con tu nombre</h2>
+    <label for="nombre">Nombre de tu negocio</label>
+    <input id="nombre" type="text" maxlength="28" value="Antojitos Doña Mary" autocomplete="off" spellcheck="false">
+    <fieldset>
+      <legend>¿Qué anunciamos?</legend>
+      <div class="opciones" id="opciones"></div>
+    </fieldset>
+    <button class="boton linea" id="pausa" type="button" aria-pressed="false">Pausar animación</button>
+    <p class="nota">Lo que escribes no se envía a nadie.</p>
+  </div>
+  <canvas id="vivo" width="540" height="960" role="img" aria-label="Anuncio animado con el nombre que escribiste"></canvas>
+</section>
+
+<section class="tamanos">
+  <h2>Un anuncio, tres pantallas</h2>
+  <div class="mesa">
+    <figure class="f-alto"><canvas data-f="0" width="360" height="640"></canvas><figcaption><b>Vertical</b> Estados de WhatsApp, TikTok e historias</figcaption></figure>
+    <figure class="f-cuadro"><canvas data-f="1" width="480" height="480"></canvas><figcaption><b>Cuadrado</b> Publicaciones de Facebook</figcaption></figure>
+    <figure class="f-largo"><canvas data-f="2" width="854" height="480"></canvas><figcaption><b>Horizontal</b> La televisión de tu local</figcaption></figure>
+  </div>
+</section>
+
+<section class="hechura" id="hechura">
+  <div class="texto">
+    <h2>Del dibujo al antojo</h2>
+    <p>Primero armamos la figura, luego le damos color y brillo. Por eso puede girar, abrirse o caer del cielo sin volver a tomar fotos.</p>
+  </div>
+  <canvas id="taller" width="1200" height="760" role="img" aria-label="Rosca en 3D: dibujo de líneas, figura sin color y producto terminado"></canvas>
+  <label class="regla">Mueve para terminarla<input id="avance" type="range" min="0" max="100" value="50" aria-valuetext="A medio terminar"></label>
+</section>
+
+<section class="mas">
+  <h2>Más muestras por negocio</h2>
+  <p>Estos son más sencillos: pantallas, texto y voz. Sirven para explicar un servicio.</p>
+  <ul id="tira"></ul>
+</section>
+
+<section class="necesitas">
+  <h2>Lo que nos mandas</h2>
+  <dl>
+    <div><dt>Una foto</dt><dd>De lo que más vendes. Con la del celular empezamos.</dd></div>
+    <div><dt>Tu nombre y logo</dt><dd>Si no tienes logo, escribimos tu nombre con letra grande.</dd></div>
+    <div><dt>Una frase</dt><dd>La oferta, el sabor o la fecha. Si no sabes qué decir, te proponemos una.</dd></div>
+  </dl>
+  <p>Te enseñamos el anuncio antes de entregarlo y cambiamos lo que no te guste.</p>
+</section>
+
+<section class="fechas" id="fechas">
+  <h2>Fechas para anunciarte</h2>
+  <ol>
+    <li style="--c:#b5122f;--t:#fff3dc"><time datetime="01-06">6 de enero</time><b>Día de Reyes</b><span>Panaderías y jugueterías</span></li>
+    <li style="--c:#f58fb0;--t:#4d0620"><time datetime="02-14">14 de febrero</time><b>Amor y amistad</b><span>Florerías, restaurantes y estéticas</span></li>
+    <li style="--c:#f7b500;--t:#3d1f00"><time datetime="04-30">30 de abril</time><b>Día del niño</b><span>Salones, pastelerías y pizzerías</span></li>
+    <li style="--c:#ff6a1f;--t:#2a0d00"><time datetime="05-10">10 de mayo</time><b>Día de las madres</b><span>Casi todos los negocios</span></li>
+    <li style="--c:#0d6a45;--t:#fff3dc"><time datetime="09-16">16 de septiembre</time><b>Fiestas patrias</b><span>Comida, bebida y ropa</span></li>
+    <li style="--c:#5b1a6b;--t:#ffd9f4"><time datetime="11-02">2 de noviembre</time><b>Día de Muertos</b><span>Panaderías y florerías</span></li>
+  </ol>
+</section>
+
+<section class="contacto" id="contacto">
+  <h2>¿Qué vendes tú?</h2>
+  <p>Mándanos el nombre de tu negocio y una foto. Te decimos qué anuncio le queda.</p>
+  <a class="boton" id="escribe" href="https://m.me/61597957828728" target="_blank" rel="noopener">Escribir por Messenger</a>
+</section>
+</main>
+
+<footer>
+  <p>Puntos de venta y más. Ixtlahuaca, Estado de México.</p>
+  <p><a href="https://danny09q.github.io/puntos-de-venta-y-mas/">Páginas y puntos de venta</a></p>
+</footer>
+<script defer src="js/pagina.min.js"></script>
+</body>
+</html>
